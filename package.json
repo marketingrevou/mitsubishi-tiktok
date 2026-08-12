@@ -6,7 +6,8 @@
   "scripts": {
     "scrape": "node scraper.js",
     "scrape:dry": "node scraper.js --dry-run",
-    "dashboard": "node generate-dashboard.js"
+    "dashboard": "node generate-dashboard.js",
+    "relocalize": "node relocalize.js"
   },
   "dependencies": {
     "apify-client": "^2.9.3",
